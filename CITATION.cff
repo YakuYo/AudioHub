@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use AudioHub, please cite it."
+title: "AudioHub"
+abstract: "A Windows multi-device audio hub that routes Android phone/tablet audio and mirrored screen to the PC via adb and scrcpy."
+authors:
+  - name: "YakuYo"
+version: "1.8.0-beta"
+date-released: "2026-12-24"
+license: "Apache-2.0"
+repository-code: "https://github.com/YakuYo/AudioHub"
+url: "https://github.com/YakuYo/AudioHub"
+keywords:
+  - "android"
+  - "audio"
+  - "scrcpy"
+  - "adb"
+  - "windows"
+  - "winforms"
+  - "webview2"
+type: software

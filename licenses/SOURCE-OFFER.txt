@@ -1,0 +1,20 @@
+AudioHub — LGPL source offer
+
+AudioHub distributes FFmpeg 8.1.2 and libusb 1.0.30 as separate,
+unmodified DLLs under the GNU Lesser General Public License, version 2.1
+or later.
+
+Corresponding source code is available from:
+- FFmpeg: https://ffmpeg.org/download.html
+- libusb: https://github.com/libusb/libusb
+- scrcpy (bundled build): https://github.com/Genymobile/scrcpy
+
+For a copy of the exact source used for the bundled DLLs, contact:
+  2631887565@qq.com
+
+This offer is valid for at least three years from the date of distribution,
+as required by LGPL-2.1 section 6.
+
+The DLLs are kept as separate, replaceable files under
+AudioHubData\tools\scrcpy-win64-v4.1\ so users can substitute their own
+LGPL builds.

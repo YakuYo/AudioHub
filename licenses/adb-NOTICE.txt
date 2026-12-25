@@ -1,0 +1,9 @@
+﻿Android platform-tools / adb NOTICE
+
+adb and AdbWinApi.dll are part of Android platform-tools.
+Upstream: https://developer.android.com/tools/releases/platform-tools
+adb source: https://android.googlesource.com/platform/packages/modules/adb
+License: Apache-2.0; platform-tools binaries are also subject to Android SDK terms.
+
+Please include the NOTICE file shipped with the exact platform-tools version
+used (37.0.0) when publishing a binary release.

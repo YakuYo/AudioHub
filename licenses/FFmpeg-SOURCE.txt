@@ -1,0 +1,16 @@
+﻿FFmpeg source / build information
+
+Verified from the bundled avcodec-62.dll:
+- FFmpeg version: 8.1.2
+- License string: "libavcodec license: LGPL version 2.1 or later"
+- No --enable-gpl in the build (not a GPL build)
+
+Bundled DLLs come from the scrcpy 4.1 Windows release:
+  https://github.com/Genymobile/scrcpy/releases
+
+Upstream FFmpeg source:
+  https://ffmpeg.org/download.html
+
+Keep FFmpeg as separate, replaceable DLLs (LGPL-2.1 obligations).
+If you replace this build with a GPL-enabled FFmpeg, the whole distribution
+must comply with GPL.

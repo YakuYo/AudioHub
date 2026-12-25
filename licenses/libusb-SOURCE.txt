@@ -1,0 +1,8 @@
+﻿libusb source
+
+Bundled libusb-1.0.dll:
+- Version: 1.0.30
+- License: LGPL-2.1-or-later
+
+Upstream: https://github.com/libusb/libusb
+Keep the DLL separate and replaceable (LGPL obligations).
