@@ -1,106 +1,29 @@
-name: Bug report
-description: 报告 AudioHub 的问题（无声、设备不出现、崩溃等）
-title: "[Bug] "
-labels: ["bug"]
+name: Feature request
+description: 建议新功能或改进
+title: "[Feature] "
+labels: ["enhancement"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        感谢反馈。提交前请先看 SUPPORT.md 和仓库根的 `反馈模板.md`，并删除日志里的设备序列号、内网 IP、用户名。
-        不方便开 Issue 的，可以把模板填好发到群里。
-  - type: input
-    id: version
-    attributes:
-      label: AudioHub 版本
-      description: 关于页或 exe 属性里的版本
-      placeholder: beta 0.4.1
-    validations:
-      required: true
-  - type: input
-    id: windows
-    attributes:
-      label: Windows 版本
-      placeholder: Windows 11 23H2 / Windows 10 22H2
-    validations:
-      required: true
-  - type: input
-    id: device
-    attributes:
-      label: 设备
-      description: 手机/平板型号 + Android 版本
-      placeholder: NX769J / Android 14
-    validations:
-      required: true
-  - type: dropdown
-    id: connection
-    attributes:
-      label: 连接方式
-      options:
-        - USB
-        - adb tcpip 无线
-        - 无线调试配对
-        - 手机热点
-        - 不确定 / 其他
-    validations:
-      required: true
-  - type: input
-    id: adb_tools
-    attributes:
-      label: 模拟器 / 其他 adb 工具
-      description: 模拟器自带 adb 会占用 5037 端口，是"设备不出现"的常见原因
-      placeholder: 否 / 雷电 9 / MuMu / scrcpy 独立版
   - type: textarea
-    id: steps
+    id: problem
     attributes:
-      label: 复现步骤
-      description: 1. 打开... 2. 点击... 3. 出现...
+      label: 你遇到的使用场景
+      description: 现在哪里不顺手？希望解决什么问题？
     validations:
       required: true
   - type: textarea
-    id: expected
+    id: proposal
     attributes:
-      label: 期望结果 / 实际结果
-    validations:
-      required: true
-  - type: dropdown
-    id: reproduce_rate
-    attributes:
-      label: 复现概率
-      description: 决定排查方式：偶现和必现往往不是同一个原因
-      options:
-        - 必现（每次 100%）
-        - 经常（>50%）
-        - 偶尔（<50%）
-        - 只出现过一次
-        - 还没试过重复
+      label: 你希望的做法
     validations:
       required: true
   - type: textarea
-    id: logs
+    id: alternatives
     attributes:
-      label: 日志
-      description: |
-        AudioHubData\boot.log 最后 30 行、ADB-TEST.bat 输出、AudioHubData\error.log（如有）。
-        请先打码设备序列号、内网 IP、用户名。
-      render: text
-  - type: checkboxes
-    id: tried
-    attributes:
-      label: 已尝试
-      options:
-        - label: 重启 AudioHub
-        - label: 重新插拔 / 重连无线
-        - label: 重启电脑
-        - label: 关闭模拟器或其他 adb 工具
-        - label: 换 USB 口 / 数据线
+      label: 替代方案 / 参考
   - type: checkboxes
     id: checks
     attributes:
       label: 确认
       options:
-        - label: 我使用的是最新 release
-          required: true
-        - label: 我已删除日志中的设备序列号/IP/ADB key
-          required: true
-        - label: 我已搜索过现有 Issue
+        - label: 我已搜索过现有 Issue/Discussions
           required: true
