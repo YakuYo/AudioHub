@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用问题 / 玩法 / Q&A
+    url: https://github.com/YakuYo/AudioHub/discussions
+    about: 不确定是不是 bug，先来 Discussions 讨论
+  - name: QQ 群 457795236
+    url: https://qm.qq.com/
+    about: AudioHub 测试反馈群；QQ 搜索群号 457795236 加入；进群先看公告
+  - name: 安全漏洞
+    url: https://github.com/YakuYo/AudioHub/security/advisories/new
+    about: 不要公开贴 exploit；走私密报告
