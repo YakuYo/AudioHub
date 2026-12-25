@@ -1,0 +1,28 @@
+# Runtime data / local builds
+AudioHubData/
+backup/
+diagnostics/
+*.log
+startup-error.txt
+error.log
+
+# Binaries (publish via GitHub Releases)
+AudioHub.exe
+AudioHub_new.exe
+/Microsoft.Web.WebView2.Core.dll
+/Microsoft.Web.WebView2.WinForms.dll
+/WebView2Loader.dll
+*.pdb
+/ui/host/UiDemo.exe
+/ui/host/UiDemo.exe.config
+
+# Private keys / signing secrets
+*.pfx
+*.p12
+*.snk
+.secrets/
+
+# IDE / build caches
+.vs/
+bin/
+obj/
